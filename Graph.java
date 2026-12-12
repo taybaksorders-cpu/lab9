@@ -13,8 +13,6 @@ import java.util.Stack;
 public class Graph{
    public ArrayList<Vertex> rowVertices;
    public ArrayList<Vertex> columnVertices;
-   Stack<String> rowNames;
-   Stack<String> columnNames;
 
    public Graph(){
         this.rowVertices = new ArrayList<>();
